@@ -1,0 +1,37 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #app { height: 100%; font-family: "PingFang SC","Microsoft YaHei", Arial, sans-serif; color: #303133; }
+a { text-decoration: none; color: inherit; }
+ul, li { list-style: none; }
+
+.page-container { padding: 20px; }
+.page-title { font-size: 18px; font-weight: 600; margin-bottom: 16px; }
+.search-bar { margin-bottom: 16px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.toolbar { margin-bottom: 12px; }
+
+.front-main {
+  min-height: calc(100vh - 200px);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.front-banner {
+  background: linear-gradient(135deg, #ff6a00 0%, #ee0979 100%);
+  color: #fff;
+  padding: 60px 0;
+  text-align: center;
+}
+.front-banner h1 { font-size: 40px; margin-bottom: 12px; }
+.front-banner p { font-size: 16px; opacity: 0.9; }
+
+.card-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+@media (max-width: 900px) { .card-list { grid-template-columns: repeat(2, 1fr); } }
+.card-item { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.06); cursor: pointer; transition: transform .2s; }
+.card-item:hover { transform: translateY(-4px); }
+.card-item .cover { width: 100%; height: 160px; background: #f4f4f5 center/cover no-repeat; display: flex; align-items: center; justify-content: center; color: #909399; }
+.card-item .body { padding: 12px; }
+.card-item .title { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.card-item .meta { font-size: 12px; color: #909399; }
+.card-item .price { color: #f56c6c; font-weight: 600; margin-top: 6px; }
+
+.section-title { font-size: 22px; font-weight: 600; margin: 30px 0 16px; border-left: 4px solid #409eff; padding-left: 10px; }
